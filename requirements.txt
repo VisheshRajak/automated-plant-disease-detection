@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu; sys_platform != "darwin"
+torchvision==0.22.1+cpu; sys_platform != "darwin"
+torch==2.7.1; sys_platform == "darwin"
+torchvision==0.22.1; sys_platform == "darwin"
+streamlit>=1.50,<2
+Pillow>=10,<13
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+
