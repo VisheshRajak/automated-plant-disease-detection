@@ -62,7 +62,7 @@ with left:
         if upload is not None:
             image = ImageOps.exif_transpose(Image.open(upload)).convert("RGB")
         elif use_example:
-            image = Image.open(ROOT / "assets" / "sample.jpg").convert("RGB")
+            image = Image.open(ROOT / "models" / "sample.jpg").convert("RGB")
         if image is not None:
             st.image(image, caption="Selected leaf", width="stretch")
     except Exception:
